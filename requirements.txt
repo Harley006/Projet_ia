@@ -1,0 +1,10 @@
+streamlit
+numpy
+pandas
+matplotlib
+pvlib
+scikit-learn
+scipy
+requests
+timezonefinder
+openpyxl
